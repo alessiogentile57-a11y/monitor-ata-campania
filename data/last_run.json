@@ -1,5 +1,5 @@
 {
-  "data_ora": "2026-11-30T06:51:12.640052+01:00",
+  "data_ora": "2026-11-30T09:17:22.582939+01:00",
   "regione": "Campania",
   "province": [
     "Avellino",
@@ -16,24 +16,23 @@
   "regola": "SOLO avvisi ufficiali con scadenza data e ora future, accertate nel testo",
   "scuole_censite": 1314,
   "scuole_tentate": 12,
-  "scuole_lette": 9,
-  "pagine_lette": 35,
-  "errori_siti": 8,
-  "scuole_cursor": 114,
+  "scuole_lette": 10,
+  "pagine_lette": 38,
+  "errori_siti": 7,
+  "scuole_cursor": 126,
   "uffici_tentati": 5,
   "rss_letti": 2,
-  "voci_rss": 0,
+  "voci_rss": 20,
   "candidati_verificati": 0,
   "nuovi_notificati": 0,
   "albi_js_non_coperti": true,
   "errori": [
-    "https://www.istitutosuperioreaeclanum.it/: ConnectionError: HTTPSConnectionPool(host='www.istitutosuperioreaeclanum.it', port=443): Max retries exceeded with ur",
-    "https://www.istitutosuperioremaffucci.it/: ConnectionError: HTTPSConnectionPool(host='www.istitutosuperioremaffucci.it', port=443): Max retries exceeded with ur",
-    "https://www.leonardodavinciav.it/: ConnectionError: HTTPSConnectionPool(host='www.leonardodavinciav.it', port=443): Max retries exceeded with url: / (Ca",
-    "https://www.istitutomnicomprensivocervinara.edu.it/: ConnectionError: HTTPSConnectionPool(host='www.istitutomnicomprensivocervinara.edu.it', port=443): Max retries exceed",
-    "https://www.istitutovanvitelli.edu.it/: ConnectionError: HTTPSConnectionPool(host='www.istitutovanvitelli.edu.it', port=443): Max retries exceeded with url: ",
-    "https://www.iteamabile.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.iteamabile.gov.it', port=443): Max retries exceeded with url: / (Cause",
-    "https://www.itisguidodorso.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.itisguidodorso.gov.it', port=443): Max retries exceeded with url: / (C",
-    "https://www.liceovirgiliomaroneavellino.edu.it/: ValueError: redirect fuori dalla fonte ufficiale"
+    "https://wwww.ddserino.it/: ConnectionError: HTTPSConnectionPool(host='wwww.ddserino.it', port=443): Max retries exceeded with url: / (Caused by ",
+    "https://www.scuolacocchia-dallachiesa.edu.it/: ConnectionError: HTTPSConnectionPool(host='www.scuolacocchia-dallachiesa.edu.it', port=443): Max retries exceeded wit",
+    "https://www.scuolacocchia-scandone.it/: ConnectionError: HTTPSConnectionPool(host='www.scuolacocchia-scandone.it', port=443): Max retries exceeded with url: ",
+    "https://www.scuolacocchia-dallachiesa.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.scuolacocchia-dallachiesa.gov.it', port=443): Max retries exceeded wit",
+    "https://www.convittogiannone.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.convittogiannone.gov.it', port=443): Max retries exceeded with url: / ",
+    "https://www.scuolamediacovotta.it/: ConnectionError: HTTPSConnectionPool(host='www.scuolamediacovotta.it', port=443): Max retries exceeded with url: / (C",
+    "https://www.superioredesanctis.it/: ConnectionError: HTTPSConnectionPool(host='www.superioredesanctis.it', port=443): Max retries exceeded with url: / (C"
   ]
 }
