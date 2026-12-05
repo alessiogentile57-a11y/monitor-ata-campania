@@ -1,5 +1,5 @@
 {
-  "data_ora": "2026-12-05T00:30:11.902142+01:00",
+  "data_ora": "2026-12-05T05:42:47.780659+01:00",
   "regione": "Campania",
   "province": [
     "Avellino",
@@ -19,7 +19,7 @@
   "scuole_lette": 11,
   "pagine_lette": 39,
   "errori_siti": 6,
-  "scuole_cursor": 258,
+  "scuole_cursor": 270,
   "uffici_tentati": 5,
   "rss_letti": 2,
   "voci_rss": 20,
@@ -27,11 +27,11 @@
   "nuovi_notificati": 0,
   "albi_js_non_coperti": true,
   "errori": [
-    "https://www.icbasiledonmilani.edu.it/: ConnectionError: HTTPSConnectionPool(host='www.icbasiledonmilani.edu.it', port=443): Max retries exceeded with url: /",
-    "https://www.icaldomorosanfeliceacancelloscalo.edu.it/: ConnectionError: HTTPSConnectionPool(host='www.icaldomorosanfeliceacancelloscalo.edu.it', port=443): Max retries exce",
-    "https://www.icbasiledonmilani.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.icbasiledonmilani.gov.it', port=443): Max retries exceeded with url: /",
-    "https://www.icboscoporticodicaserta.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.icboscoporticodicaserta.gov.it', port=443): Max retries exceeded with ",
-    "https://www.icaltocasertano.it/: ConnectTimeout: HTTPSConnectionPool(host='www.icaltocasertano.it', port=443): Max retries exceeded with url: / (Caus",
-    "https://www.icassolimene.it/: ValueError: redirect fuori dalla fonte ufficiale"
+    "https://www.iccalderisi.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.iccalderisi.gov.it', port=443): Max retries exceeded with url: / (Caus",
+    "https://www.iccalcara.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.iccalcara.gov.it', port=443): Max retries exceeded with url: / (Caused",
+    "https://www.iccapolddsannicolalastrada.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.iccapolddsannicolalastrada.gov.it', port=443): Max retries exceeded wi",
+    "https://www.iccastelvolturno.gov.it/: ConnectionError: HTTPSConnectionPool(host='www.iccastelvolturno.gov.it', port=443): Max retries exceeded with url: / ",
+    "https://www.iccapriatiavolturno.it/: HTTPError: 526 Server Error: <none> for url: https://www.iccapriatiavolturno.it/",
+    "https://www.iccalcara.edu.it/: ValueError: redirect fuori dalla fonte ufficiale"
   ]
 }
